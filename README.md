@@ -4,7 +4,7 @@ An interactive web-based physics simulation for projectile motion, built using t
 
 ## Live Demo
 - GitHub Pages: https://poliymnia072013-ops.github.io/homework-senel/
-- Netlify: *(varsa Netlify linkini buraya yapıştırabilirsin)*
+- Netlify: https://homework-senel.netlify.app/
 
 ## Features
 - Adjustable launch angle, initial speed, and starting height
