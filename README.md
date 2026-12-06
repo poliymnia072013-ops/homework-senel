@@ -2,7 +2,7 @@
 
 An interactive lesson on projectile motion: how a launch splits into two independent motions, what sets the range, and how air resistance changes the picture.
 
-**Live site:** add your GitHub Pages link here.
+**Live site:** [https://poliymnia072013-ops.github.io/homework-senel/](https://poliymnia072013-ops.github.io/homework-senel/)
 
 ## What is inside
 - **Lab:** drag from the cannon like a slingshot (or use the sliders), 3 worlds (Earth, Moon, Mars), optional air resistance, a target game, zoom and pan, and a built-in verification table.
