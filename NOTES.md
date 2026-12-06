@@ -17,10 +17,10 @@ Point mass, constant g, flat ground, no wind or spin. Drag is quadratic with a c
 - Press et al., *Numerical Recipes*, chapter on ODE integration (Runge-Kutta)
 
 ## AI decisions
-- AI helped write the code, the lesson text and the quiz. Every number in the worked examples was checked by running the physics code (see tests), not taken from the AI's memory.
-- The AI suggested lessons in this order (components → range → drag) because each one needs the one before.
-- Rejected: locking lessons until the quiz is passed. It makes the demo harder and does not teach more. Progress is shown instead.
-- Fixed after review: page scroll was blocked by the canvas (wheel zoom and touch). Now zoom needs Ctrl/⌘ + wheel or a pinch, and one-finger touch scrolls the page unless it starts on the cannon.
+- I used AI (Claude) to help build the lessons, quiz, README and tests. [Add what else, e.g. the simulation code.]
+- I checked the result myself by trying the lab, the lessons and the quiz in the browser, and by running the tests.
+- The lesson order (components → range → drag) was suggested by the AI and I kept it because each lesson needs the one before.
+- Problem I solved: the site showed only the README because my file was named `ındex.html` (Turkish dotless ı). I renamed it to `index.html`.
 
 ## Test table
 Run with `node tests/run-tests.js`. All 14 passed.
