@@ -17,7 +17,7 @@ Point mass, constant g, flat ground, no wind or spin. Drag is quadratic with a c
 - Press et al., *Numerical Recipes*, chapter on ODE integration (Runge-Kutta)
 
 ## AI decisions
-- I used AI (Claude) to help build the lessons, quiz, README and tests. [Add what else, e.g. the simulation code.]
+- I used AI (Claude) to help build the lessons, quiz, README and tests. I used AI (Claude) to help build the simulation, lessons, quiz, README and tests.
 - I checked the result myself by trying the lab, the lessons and the quiz in the browser, and by running the tests.
 - The lesson order (components → range → drag) was suggested by the AI and I kept it because each lesson needs the one before.
 - Problem I solved: the site showed only the README because my file was named `ındex.html` (Turkish dotless ı). I renamed it to `index.html`.
